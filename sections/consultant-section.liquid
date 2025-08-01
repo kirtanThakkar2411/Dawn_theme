@@ -1,0 +1,68 @@
+{% schema %}
+{
+  "name": "Drone Consultation CTA",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading_top",
+      "label": "Top Heading",
+      "default": "Curious if a Drone"
+    },
+    {
+      "type": "text",
+      "id": "heading_bottom",
+      "label": "Bold Heading",
+      "default": "Makes Sense for You?"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Let's figure it out together. Schedule a free, no-obligation call with one of our experts. We’ll answer your questions, learn about your operation, and give you an honest assessment of what a spray drone could do for your bottom line."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Text",
+      "default": "Schedule Your Free Consultation"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Drone Consultation CTA"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="drone-cta-wrapper">
+  <div class="page-width">
+    <div class="drone-cta-content">
+      <h2>
+        <span class="light">{{ section.settings.heading_top }}</span>
+        <span class="bold">{{ section.settings.heading_bottom }}</span>
+      </h2>
+      <p>{{ section.settings.description }}</p>
+      {% if section.settings.button_link != blank %}
+        <a href="{{ section.settings.button_link }}" class="cta-button">
+          {{ section.settings.button_label }}
+          <span class="arrow">
+            <svg width="27" height="22" viewBox="0 0 27 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 10L25 10" stroke="black" stroke-width="2.28"/>
+              <path d="M14.7998 1.07996L24.8834 10.2L14.7998 20.2836" stroke="black" stroke-width="2.28"/>
+            </svg>
+          </span>
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+  
+
+{{ 'consultant.css'|asset_url|stylesheet_tag }}

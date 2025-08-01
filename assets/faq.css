@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'New Science';
+    src: url('https://cdn.shopify.com/s/files/1/0716/7210/3064/files/NewScience-Regular.woff?v=1752672376') format('woff2'),
+        url('NewScience-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+  font-family: 'New Science', sans-serif;
+}
+
+-section-wrapper {
+  padding: 60px 20px;
+  background-color: #f7f7f7;
+  border-radius: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+  
+}
+.shopify-section.faq-section {
+    background: #000;
+    padding: 10rem 0;
+}
+.faq-title {
+  text-align: center;
+  font-size:5rem;
+  margin-bottom: 40px;
+  color: #FFFFFF;
+  font-family:'New Science',sans-serif;
+  font-weight: 600;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+  
+}
+.faq-item:last-child{
+  border: none;
+}
+
+.faq-question {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  padding: 10px 0;
+ color: #ffffff;
+  font-family:'New Science',sans-serif;
+}
+
+.faq-toggle-icon {
+  font-size: 2rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.faq-toggle-icon .vertical {
+  transition: opacity 0.3s ease;
+}
+
+.faq-question.active .faq-toggle-icon .vertical {
+  opacity: 0;
+}
+.faq-toggle-icon .icon-minus {
+  display: none;
+}
+
+.faq-question.active .faq-toggle-icon .icon-plus {
+  display: none;
+}
+
+.faq-question.active .faq-toggle-icon .icon-minus {
+  display: inline;
+}
+
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  color: #ffffff;
+  font-size:2rem;
+  line-height: 1.6;
+  font-family:'New Science',sans-serif;
+  font-weight: 400;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 300px;
+}
+@media(max-width:768px){
+  .faq-title{
+    font-size: 2rem;
+  }
+  .faq-question{
+    font-size: 1.5rem;
+  }
+  .faq-answer{
+    font-size: 1.5rem;
+  }
+}

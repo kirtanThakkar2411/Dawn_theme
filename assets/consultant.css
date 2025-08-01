@@ -1,0 +1,131 @@
+@font-face {
+  font-family: 'New Science';
+  src: url('https://cdn.shopify.com/s/files/1/0716/7210/3064/files/NewScience-Regular.woff?v=1752672376') format('woff2'),
+       url('NewScience-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.drone-cta-wrapper {
+    background: linear-gradient(320.01deg,#0000 25.25%,#0000004b 36.51%,#00000068 46.92%,#00000080 59.09%);
+    padding: 14vw 1.2vw 11vw;
+    text-align: center;
+    color: #fff;
+    font-family: New Science,Arial,sans-serif;
+}
+.drone-cta-content h2 {
+  font-size:5rem;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+.light {
+    opacity:10;
+}
+
+.drone-cta-content h2 .light {
+  font-weight: 400;
+  display: block;
+  color: #FFFFFF;
+  font-size: 4.5rem;
+}
+
+.drone-cta-content h2 .bold {
+  font-weight: 600;
+  display: block;
+  font-size: 5rem;
+}
+
+.drone-cta-content p {
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #fff;
+    margin: 52px auto 100px auto;
+    width: 100%;
+    max-width: 871px;
+}
+
+.cta-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 411px;
+  background: #97f766;
+  color: #000;
+  padding: 16px 32px;
+  font-weight: 600;
+  border-radius: 24px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  margin: 0 auto;
+  font-size: 1.6rem;
+}
+
+.cta-button:hover {
+  background: #76ff03;
+}
+
+.cta-button .arrow {
+  margin-left: 10px;
+  display: flex;
+}
+
+.cta-button .arrow svg {
+  width: 22px;
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  .drone-cta-content h2 .light,
+  .drone-cta-content h2 .bold {
+    font-size: 3.5rem;
+  }
+
+  .drone-cta-content p {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .shopify-section, .testimonial-section{
+    padding: 0;
+  }
+  .drone-cta-content h2 {
+    font-size: 2.5rem;
+  }
+
+  .drone-cta-content h2 .light,
+  .drone-cta-content h2 .bold {
+    font-size: 2.5rem;
+  }
+
+  .drone-cta-content p {
+    font-size: 1.6rem;
+      margin: 35px auto 50px;
+  }
+  .cta-button {
+    font-size: 1.4rem;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .drone-cta-content h2 .light,
+  .drone-cta-content h2 .bold {
+    font-size: 2rem;
+  }
+
+  .drone-cta-content p {
+    font-size: 1.4rem;
+  }
+
+  .cta-button {
+    font-size: 1.2rem;
+    padding: 10px 16px;
+  }
+
+  .cta-button .arrow svg {
+    width: 18px;
+  }
+}

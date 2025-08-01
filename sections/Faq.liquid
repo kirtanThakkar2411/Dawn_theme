@@ -1,0 +1,82 @@
+<div class="page-width">
+  <div class="faq-container">
+    <h2 class="faq-title">{{ section.settings.title }}</h2>
+
+    <div class="faq-items">
+      {% for block in section.blocks %}
+        <div class="faq-item">
+          <button class="faq-question">
+            {{ block.settings.question }}
+           <span class="faq-toggle-icon">
+  <!-- Plus Icon -->
+  <svg class="icon-plus" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 8H16" stroke="white"/>
+    <path d="M8 0L8 16" stroke="white"/>
+  </svg>
+
+  <!-- Minus Icon -->
+  <svg class="icon-minus" width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 1H16" stroke="white"/>
+  </svg>
+</span>
+
+          </button>
+          <div class="faq-answer">
+            <p>{{ block.settings.answer }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "FAQ Toggle",
+  "tag": "section",
+  "class": "faq-section",
+  "max_blocks": 10,
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Frequently Asked Questions"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "What is your return policy?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "Answer",
+          "default": "You can return your item within 30 days of receiving it."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "FAQ Toggle",
+      "category": "Text",
+      "blocks": [
+        { "type": "faq" },
+        { "type": "faq" }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+
+{{ 'faq.css'|asset_url|stylesheet_tag }}
+{{ 'faq.js'|asset_url|script_tag }}

@@ -1,0 +1,69 @@
+<div class="testimonial-slider-wrapper">
+  <div class="testimonial-slider">
+    {% for block in section.blocks %}
+      <div class="testimonial-slide">
+        {% if block.settings.testimonial_image != blank %}
+          <img src="{{ block.settings.testimonial_image | img_url: '100x100' }}" alt="{{ block.settings.author }}" class="testimonial-image" />
+        {% endif %}
+        <p class="testimonial-quote">"{{ block.settings.quote }}"</p>
+        <p class="testimonial-author">– {{ block.settings.author }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Testimonial Slider",
+  "tag": "section",
+  "class": "testimonial-section",
+  "max_blocks": 10,
+  "settings": [],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "testimonial_image",
+          "label": "Author Image"
+        },
+        {
+          "type": "text",
+          "id": "quote",
+          "label": "Testimonial Quote",
+          "default": "This product changed my life!"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author Name",
+          "default": "John Doe"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonial Slider",
+      "category": "Testimonials",
+      "blocks": [
+        { "type": "testimonial" },
+        { "type": "testimonial" }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<!-- Load jQuery globally -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Slick Carousel JS and CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+{{ 'Testomonial.css'|asset_url|stylesheet_tag }}
+{{ 'testomonial.js'|asset_url|script_tag }}

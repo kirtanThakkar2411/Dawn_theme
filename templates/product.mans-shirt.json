@@ -1,0 +1,222 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "snap_coupon_coupon_code_anchor_8pN6JG": {
+          "type": "shopify://apps/snap-coupon/blocks/coupon-code-anchor/e6d922e0-f97f-4802-9462-9850fe7cc76f",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "collapsible_tab_RG9bhK": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Description",
+            "icon": "shirt",
+            "content": "<p>{{ product.metafields.custom.fabric | metafield_tag }}</p>",
+            "page": ""
+          }
+        },
+        "custom_liquid_r8Cz3P": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{{ product.metafields.custom.fabric | metafield_tag }}"
+          }
+        },
+        "easyflow_app_block_chAMje": {
+          "type": "shopify://apps/easyflow/blocks/app-block/83d04f43-e63e-4a8d-82b9-e4f0b41ef22f",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "snap_coupon_coupon_code_anchor_8pN6JG",
+        "share",
+        "collapsible_tab_RG9bhK",
+        "custom_liquid_r8Cz3P",
+        "easyflow_app_block_chAMje"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h1",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_T8RqiK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_F7aCQy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Levi's®",
+            "heading_size": "h1"
+          }
+        },
+        "text_UiVMED": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/> Levi's® shirts are known for their classic American style, quality craftsmanship, and everyday comfort. Whether it's a crisp button-down or a casual denim shirt, Levi's offers timeless designs that blend rugged appeal with modern fits, making them a versatile choice for any wardrobe.<br/><br/></p>",
+            "text_style": "body"
+          }
+        },
+        "button_AzrJLz": {
+          "type": "button",
+          "settings": {
+            "button_label": "Buy Now",
+            "button_link": "shopify://collections/shirt",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_F7aCQy",
+        "text_UiVMED",
+        "button_AzrJLz"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/man-dressed-in-monochrome-by-white-wall.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_GLHdTA": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"fabric-info\">\n  {{ product.metafields.custom.fabric | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_tnCiMf": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"product-img\">\n{% for media in product.metafields.custom.product_image.value %}\n  <img src=\"{{ media | img_url: 'master' }}\" alt=\"Product Image\" class=\"shirt-image\">\n<h2>This is the fictional image of product the real product may be diffrent</h2>\n{% endfor %}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "1753177833711fcee1": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_preview_badge_NiMFyG": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "judge_me_reviews_review_widget_kyifKn": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_NiMFyG",
+        "judge_me_reviews_review_widget_kyifKn"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "image_with_text_T8RqiK",
+    "custom_liquid_GLHdTA",
+    "custom_liquid_tnCiMf",
+    "1753177833711fcee1"
+  ]
+}

@@ -1,0 +1,487 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/b4.jpg",
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "image_behavior": "zoom-in",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 20,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_pK6Pky": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LhUbKE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Explore  Fashion",
+            "heading_size": "h1"
+          }
+        },
+        "text_6rUj8E": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_B8YYTN": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_LhUbKE",
+        "text_6rUj8E",
+        "button_B8YYTN"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/hero4.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "zoom-in",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "slideshow_KQiYHB": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_UPLYfP": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/stylish-young-woman-posing.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Own Your Style",
+            "heading_size": "h1",
+            "subheading": "<strong>\"Where bold fashion meets effortless confidence.\"</strong>",
+            "button_label": "Discover Style",
+            "link": "shopify://products/top-wear-women",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-4"
+          }
+        },
+        "slide_UWGaUi": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/model-laughs-barefoot.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Own the Moment",
+            "heading_size": "h1",
+            "subheading": "<em>Designed to turn heads, made to empower.</em>",
+            "button_label": "Made for you",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_QaPneP": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/smiling-woman-poses.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Simple. Strong. Stylish.",
+            "heading_size": "h1",
+            "subheading": "Timeless pieces for the modern soul.",
+            "button_label": "Own the Style",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_bR4qaP": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/woman-in-summer-floral-fashion.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Refined Luxury",
+            "heading_size": "h1",
+            "subheading": "<em>Elegance in every thread.</em>",
+            "button_label": "Discover Elegance",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_UPLYfP",
+        "slide_UWGaUi",
+        "slide_QaPneP",
+        "slide_bR4qaP"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "grid",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "featured_blog_6RbMmd": {
+      "type": "featured-blog",
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "blog": "this-is-our-blog",
+        "post_limit": 3,
+        "heading": "Blog posts",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "slideshow_U8zqxr": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_LcbUJq": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/mens-fashion-man-in-shirt-and-jeans-leaning-on-bicycle.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Elevate Every Detail",
+            "heading_size": "h1",
+            "subheading": "Precision. Elegance. Confidence.",
+            "button_label": "Shop the Look",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_tTPjNq": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/man-dressed-in-monochrome-by-white-wall.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "The Art of Dressing Well",
+            "heading_size": "h1",
+            "subheading": "Subtle sophistication. Undeniable presence.",
+            "button_label": "View Collection",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_9TiWcW": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/three-piece-suit.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Dress Like You Mean It",
+            "heading_size": "h1",
+            "subheading": "<em>Luxury tailored for the modern gentleman.</em>",
+            "button_label": "Shop Premium Wear",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_kpppmw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/hotdog-pin-man-jean-jacket.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "Raw. Real. Refined.",
+            "heading_size": "h1",
+            "subheading": "Luxury denim, stitched for sophistication.",
+            "button_label": "Explore the Shirt",
+            "link": "shopify://products/printed-shirts",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_LcbUJq",
+        "slide_tTPjNq",
+        "slide_9TiWcW",
+        "slide_kpppmw"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "grid",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "video_BppxMi": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "More Than Just a Store – It's a Movement",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://youtu.be/m2idbYAuVrg?si=NrG5Bujb2i3hxRRm",
+        "cover_image": "shopify://shop_images/model-laughs-barefoot.jpg",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "location_Xxhrp9": {
+      "type": "location",
+      "name": "Store Locations Map",
+      "settings": {
+        "map_title": "Find Our Stores",
+        "map_embed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.6925025277756!2d72.51217687408754!3d23.0717323791393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9deca7b136c1%3A0x1bbd27c9f686d3d9!2sConcatstring%20Solutions%20Private%20Limited!5e0!3m2!1sen!2sin!4v1752565572171!5m2!1sen!2sin\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+      }
+    },
+    "testmonial_qTjn4w": {
+      "type": "Testmonial",
+      "blocks": {
+        "testimonial_NFf4xU": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/testomonial-person.jpg",
+            "quote": "This product changed my life!",
+            "author": "John Doe"
+          }
+        },
+        "testimonial_Ct3jh8": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/ciara.png",
+            "quote": "This product changed my life!",
+            "author": "John Doe"
+          }
+        },
+        "testimonial_PeFLtc": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/testomonial-person-2.avif",
+            "quote": "This product changed my life!",
+            "author": "John Doe"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_NFf4xU",
+        "testimonial_Ct3jh8",
+        "testimonial_PeFLtc"
+      ],
+      "name": "Testimonial Slider",
+      "settings": {}
+    },
+    "faq_JaCnfm": {
+      "type": "Faq",
+      "blocks": {
+        "faq_QxNCdH": {
+          "type": "faq",
+          "settings": {
+            "question": "Honestly, how hard is it to learn to fly? I'm a farmer, not a gamer.",
+            "answer": "You can return your item within 30 days of receiving it."
+          }
+        },
+        "faq_riQfEE": {
+          "type": "faq",
+          "settings": {
+            "question": "What happens if I crash? Are these things durable?",
+            "answer": "Delivery typically takes 5–7 business days."
+          }
+        },
+        "faq_wTBRQf": {
+          "type": "faq",
+          "settings": {
+            "question": "What about licenses and FAA rules? This seems complicated.",
+            "answer": "Yes, we offer international shipping to most countries."
+          }
+        },
+        "faq_GTNwKE": {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the box? What other gear will I need?",
+            "answer": "You can reach us via email or through the contact form on our website."
+          }
+        },
+        "faq_r8pGPc": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the return on investment (ROI) with a spraying drone?",
+            "answer": "Delivery typically takes 5–7 business days."
+          }
+        },
+        "faq_aBPerc": {
+          "type": "faq",
+          "settings": {
+            "question": "How much area can I realistically spray with a drone?",
+            "answer": "Delivery typically takes 5–7 business days."
+          }
+        },
+        "faq_RCCjQH": {
+          "type": "faq",
+          "settings": {
+            "question": "How much area can I realistically spray with a drone?",
+            "answer": "This depends on the drone model and your application rate (gallons per acre). With efficient battery cycling and a good workflow, many operators cover 40-80 acres per hour. During a consultation, we can give you a much more precise estimate based on your specific operation."
+          }
+        }
+      },
+      "block_order": [
+        "faq_QxNCdH",
+        "faq_riQfEE",
+        "faq_wTBRQf",
+        "faq_GTNwKE",
+        "faq_r8pGPc",
+        "faq_aBPerc",
+        "faq_RCCjQH"
+      ],
+      "name": "FAQ Toggle",
+      "settings": {
+        "title": "Your Questions, Answered"
+      }
+    },
+    "consultant_section_JCQcaM": {
+      "type": "consultant-section",
+      "name": "Drone Consultation CTA",
+      "settings": {
+        "heading_top": "Curious if a Drone",
+        "heading_bottom": "Makes Sense for You?",
+        "description": "Let's figure it out together. Schedule a free, no-obligation call with one of our experts. We’ll answer your questions, learn about your operation, and give you an honest assessment of what a spray drone could do for your bottom line.",
+        "button_label": "Schedule Your Free Consultation",
+        "button_link": "#"
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "featured_collection",
+    "image_with_text_pK6Pky",
+    "slideshow_KQiYHB",
+    "featured_blog_6RbMmd",
+    "slideshow_U8zqxr",
+    "video_BppxMi",
+    "location_Xxhrp9",
+    "testmonial_qTjn4w",
+    "faq_JaCnfm",
+    "consultant_section_JCQcaM"
+  ]
+}

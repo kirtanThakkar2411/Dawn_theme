@@ -1,0 +1,72 @@
+<!-- sections/store-locations-map.liquid -->
+
+{% schema %}
+{
+  "name": "Store Locations Map",
+  "settings": [
+    {
+      "type": "text",
+      "id": "map_title",
+      "label": "Section Title",
+      "default": "Find Our Stores"
+    },
+    {
+      "type": "textarea",
+      "id": "map_embed",
+      "label": "Google Map Embed Code",
+      "default": "<iframe src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.6925025277756!2d72.51217687408754!3d23.0717323791393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9deca7b136c1%3A0x1bbd27c9f686d3d9!2sConcatstring%20Solutions%20Private%20Limited!5e0!3m2!1sen!2sin!4v1752565572171!5m2!1sen!2sin' width='600' height='450' style='border:0;' allowfullscreen='' loading='lazy' referrerpolicy='no-referrer-when-downgrade'></iframe>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "location",
+      "name": "Location",
+      "settings": [
+        {
+          "type": "text",
+          "id": "location_name",
+          "label": "Location Name",
+          "default": "Ahmedabad Office"
+        },
+        {
+          "type": "text",
+          "id": "location_address",
+          "label": "Address",
+          "default": "Concatstring Solutions, Ahmedabad, Gujarat"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Store Locations Map",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="store-locations-map section">
+  <div class="page-width">
+    <h2 class="map-title">{{ section.settings.map_title }}</h2>
+
+    <div class="map-container">
+      <div class="responsive-map">
+        {{ section.settings.map_embed }}
+      </div>
+    </div>
+
+    <div class="location-details">
+      <ul>
+        {% for block in section.blocks %}
+          <li>
+            <strong>{{ block.settings.location_name }}</strong><br>
+            {{ block.settings.location_address }}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+{{ 'location.css'|asset_url|stylesheet_tag}}
